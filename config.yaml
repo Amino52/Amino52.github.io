@@ -157,17 +157,17 @@ params:
     title: "A propos"
     image: "/images/photo.jpg"
     content: |-
-      Je suis actuellement en première année de BTS SIO (Services Informatiques aux Organisations) option SISR (Solutions d'Infrastructures, Systèmes et Réseaux) au lycée Edme Bouchardon à Chaumont. Avant mon BTS, j'ai eu mon Brevet avec mention Bien au collège la Rochotte puis, mon BAC PRO SN (Systèmes Numériques) au lycée Eugène Decomble. 
+      Je suis actuellement en BTS SIO (Services Informatiques aux Organisations) option SISR (Solutions d'Infrastructures, Systèmes et Réseaux) au lycée Edme Bouchardon à Chaumont. Avant mon BTS, j'ai eu mon Brevet avec mention Bien au collège la Rochotte puis, mon BAC PRO SN (Systèmes Numériques) au lycée Eugène Decomble. 
       
       
     skills:
       enable: true
-      title: "Voici quelques logiciels quue je maitrise"
+      title: "Voici quelques logiciels que je maitrise"
       items:
         - "HTML"
-        - "CSS"
-        - "C#"
-        - "sql"
+        - "ProxMox"
+        - ""
+        - ""
         
 
   # Experience
