@@ -166,8 +166,8 @@ params:
       items:
         - "HTML"
         - "ProxMox"
-        - ""
-        - ""
+        - "Windows Server"
+        - "FOG"
         
 
   # Experience
